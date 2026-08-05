@@ -1,0 +1,11 @@
+CustomerID,Name,Age,Gender,Subscription,MonthlyCharges,Tenure,Churn
+101,Rahul,22,Male,Basic,300,5,Yes
+102,Priya,24,Female,Premium,700,18,No
+103,Amit,30,Male,Basic,350,6,Yes
+104,Sneha,28,Female,Premium,800,24,No
+105,Anil,35,Male,Basic,400,8,Yes
+106,Divya,27,Female,Premium,750,20,No
+107,Ravi,23,Male,Basic,320,4,Yes
+108,Kavya,31,Female,Premium,780,22,No
+109,Arjun,26,Male,Basic,360,7,Yes
+110,Pooja,29,Female,Premium,820,25,No
